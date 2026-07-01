@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1696 956" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1F4F62"/>
+      <stop offset="50%" stop-color="#C2410C" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E7C77B" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cliff" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#3A3833"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </linearGradient>
+    <linearGradient id="house" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#D7CFC0"/>
+      <stop offset="100%" stop-color="#A8A29E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.72" cy="0.42" r="0.22">
+      <stop offset="0%" stop-color="#F4EFE6" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0"/>
+    </filter>
+  </defs>
+  <rect width="1696" height="956" fill="url(#sky)"/>
+  <rect width="1696" height="956" fill="url(#sun)"/>
+  <path d="M0 620 L240 540 L380 580 L560 520 L740 580 L920 540 L1100 600 L1280 560 L1460 600 L1696 560 L1696 956 L0 956 Z" fill="#1F4F62" opacity="0.65"/>
+  <path d="M0 740 L180 700 L360 720 L520 690 L720 730 L900 700 L1100 740 L1280 720 L1460 740 L1696 720 L1696 956 L0 956 Z" fill="#0E0E10" opacity="0.85"/>
+  <path d="M0 820 L1696 820 L1696 956 L0 956 Z" fill="url(#cliff)"/>
+  <g>
+    <rect x="520" y="700" width="560" height="120" fill="url(#house)"/>
+    <rect x="520" y="660" width="560" height="40" fill="#EDE7DC"/>
+    <g fill="#1A1A1C" opacity="0.85">
+      <rect x="540" y="720" width="120" height="80"/>
+      <rect x="680" y="720" width="120" height="80"/>
+      <rect x="820" y="720" width="120" height="80"/>
+      <rect x="960" y="720" width="100" height="80"/>
+    </g>
+    <rect x="520" y="700" width="560" height="6" fill="#0E0E10" opacity="0.6"/>
+    <rect x="700" y="780" width="200" height="22" fill="#4FB7DD" opacity="0.6"/>
+  </g>
+  <g fill="#5F6B53" opacity="0.6">
+    <circle cx="180" cy="900" r="80"/>
+    <circle cx="320" cy="930" r="60"/>
+    <circle cx="1280" cy="900" r="90"/>
+    <circle cx="1460" cy="930" r="60"/>
+  </g>
+  <rect width="1696" height="956" filter="url(#grain)"/>
+</svg>
